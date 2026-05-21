@@ -1,0 +1,339 @@
+# Este Medical & Aesthetic Hospital — QR Landing Page
+
+Save the following as `index.html`
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Este Medical Bangladesh</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f7fb;
+      color: #222;
+      padding: 30px 15px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .header h1 {
+      font-size: 40px;
+      color: #0f172a;
+      margin-bottom: 10px;
+    }
+
+    .header p {
+      color: #64748b;
+      font-size: 16px;
+    }
+
+    .branches {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 18px;
+      padding: 25px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      transition: 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+    }
+
+    .branch-title {
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 18px;
+      color: #111827;
+    }
+
+    .info {
+      margin-bottom: 14px;
+      line-height: 1.7;
+      color: #475569;
+      font-size: 15px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .btn {
+      text-decoration: none;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: bold;
+      transition: 0.3s;
+      display: inline-block;
+    }
+
+    .call-btn {
+      background: #10b981;
+      color: white;
+    }
+
+    .map-btn {
+      background: #2563eb;
+      color: white;
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 60px;
+      color: #64748b;
+      font-size: 14px;
+    }
+
+    .qr-section {
+      margin-top: 60px;
+      text-align: center;
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    }
+
+    .qr-section h2 {
+      margin-bottom: 20px;
+      color: #111827;
+    }
+
+    .qr-section img {
+      width: 220px;
+      max-width: 100%;
+    }
+
+    .note {
+      margin-top: 15px;
+      color: #64748b;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    @media(max-width: 600px) {
+      .header h1 {
+        font-size: 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="header">
+      <h1>Este Medical Bangladesh</h1>
+      <p>
+        Find all our branches, locations, and contact details below.
+      </p>
+    </div>
+
+
+    <div class="branches">
+
+      <!-- BRANCH 1 -->
+      <div class="card">
+
+        <div class="branch-title">
+          Este Aesthetic Hospital
+        </div>
+
+        <div class="info">
+          📍 Concord Silvy Heights (4th floor), Plot - 11/A, Block- CWS (A), Bir Uttam Mir Shawkat Road, Gulshan Ave, Dhaka 1212
+        </div>
+
+        <div class="info">
+          📞 +8801713882992
+        </div>
+
+        <div class="buttons">
+
+          <a class="btn call-btn"
+             href="tel:+8801713882992">
+             Call Now
+          </a>
+
+          <a class="btn map-btn"
+             href="https://maps.app.goo.gl/e3Crw7ETG4TF45TZ6"
+             target="_blank">
+             View Map
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <!-- BRANCH 2 -->
+      <div class="card">
+
+        <div class="branch-title">
+          Este Medical Bangladesh (Dhaka)
+        </div>
+
+        <div class="info">
+          📍 No. 57, Block-B, Suvastu Suraiya Trade Center (5th Floor), Plot, Kemal Ataturk Avenue, Dhaka 1213
+        </div>
+
+        <div class="info">
+          📞 01968396674
+        </div>
+
+        <div class="buttons">
+
+          <a class="btn call-btn"
+             href="tel:+8801968396674">
+             Call Now
+          </a>
+
+          <a class="btn map-btn"
+             href="https://maps.app.goo.gl/4QXXb4ZmEj5LVDht6"
+             target="_blank">
+             View Map
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <!-- BRANCH 3 -->
+      <div class="card">
+
+        <div class="branch-title">
+          Este Medical Bangladesh (Chittagong)
+        </div>
+
+        <div class="info">
+          📍 Yousuf Minar (3rd Floor), New 77, (OLD N-51/B East Pahartoli, Zakir Hossain Rd, Chattogram 4225
+        </div>
+
+        <div class="info">
+          📞 01968396674
+        </div>
+
+        <div class="buttons">
+
+          <a class="btn call-btn"
+             href="tel:+8801968396674">
+             Call Now
+          </a>
+
+          <a class="btn map-btn"
+             href="https://maps.app.goo.gl/3q5U7maP3GDMTMdF9"
+             target="_blank">
+             View Map
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- QR SECTION -->
+    <div class="qr-section">
+
+      <h2>Scan QR Code</h2>
+
+      <!-- IMPORTANT -->
+      <!-- Replace YOUR_WEBSITE_LINK below with your actual website/page link after uploading -->
+
+      <img
+        src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=YOUR_WEBSITE_LINK"
+        alt="QR Code"
+      >
+
+      <div class="note">
+        After uploading this file online using Netlify or Vercel,
+        replace <b>YOUR_WEBSITE_LINK</b> with your actual page URL.
+      </div>
+
+    </div>
+
+
+    <div class="footer">
+      © 2026 Este Medical Bangladesh. All Rights Reserved.
+    </div>
+
+  </div>
+
+</body>
+</html>
+```
+
+## Final Steps
+
+### 1. Upload Online
+
+Use one of these free services:
+
+* Netlify
+* Vercel
+* GitHub Pages
+
+### 2. After Uploading
+
+You’ll get a website link like:
+
+```text
+https://esteemedical.netlify.app
+```
+
+### 3. Replace This Part
+
+```html
+YOUR_WEBSITE_LINK
+```
+
+with your actual website URL.
+
+Example:
+
+```html
+https://esteemedical.netlify.app
+```
+
+Then your QR code will work perfectly.
+
+### 4. Save & Refresh
+
+Done. Your QR code will now open the full branch landing page with:
+
+* all 3 locations,
+* call buttons,
+* Google Maps,
+* mobile support.
